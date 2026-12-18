@@ -122,4 +122,30 @@ static inline char* realpath(const char* p, char* out) {
     for (char* c = r; *c; ++c) if (*c == '\\') *c = '/';
     return r;
 }
+#include <fcntl.h>
+#include <pthread.h>
+#include <libgen.h>
+#ifndef O_CLOEXEC
+#define O_CLOEXEC _O_BINARY
+#endif
+#ifndef PTHREAD_RECURSIVE_MUTEX_INITIALIZER_NP
+#define PTHREAD_RECURSIVE_MUTEX_INITIALIZER_NP PTHREAD_RECURSIVE_MUTEX_INITIALIZER
+#endif
+#ifndef __LIBC_HIDDEN__
+#define __LIBC_HIDDEN__
+#endif
+#ifndef powerof2
+#define powerof2(x) ((((x) - 1) & (x)) == 0)
+#endif
+
+static inline char* stpcpy(char* d, const char* s) {
+    size_t n = strlen(s);
+    memcpy(d, s, n + 1);
+    return d + n;
+}
+
+static inline ssize_t readlink(const char* p, char* b, size_t n) {
+    errno = EINVAL;
+    return -1;
+}
 #endif
