@@ -1,0 +1,370 @@
+[1/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/dlfcn.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/dlfcn.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/dlfcn.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\dlfcn.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/dlfcn.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/dlfcn.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_globals.h:39,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/dlfcn.cpp:42:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_fdsan.h:38:10: fatal error: sys/resource.h: No such file or directory
+   38 | #include <sys/resource.h>
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+[2/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/rt.cpp.obj
+[3/39] Building CXX object CMakeFiles/linker.dir/bionic/libc/bionic/bionic_call_ifunc_resolver.cpp.obj
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/libc/bionic/bionic_call_ifunc_resolver.cpp: In function 'Elf32_Addr __bionic_call_ifunc_resolver(Elf32_Addr)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/libc/bionic/bionic_call_ifunc_resolver.cpp:64:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+   64 | }
+      | ^
+[4/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_gdb_support.cpp.obj
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_gdb_support.cpp:41:18: warning: narrowing conversion of '(uintptr_t)rtld_db_dlactivity' from 'uintptr_t' {aka 'long long unsigned int'} to 'Elf32_Addr' {aka 'unsigned int'} [-Wnarrowing]
+   41 |     {1, nullptr, reinterpret_cast<uintptr_t>(&rtld_db_dlactivity), r_debug::RT_CONSISTENT, 0};
+      |                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[5/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_dlwarning.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_dlwarning.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_dlwarning.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_dlwarning.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_dlwarning.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_dlwarning.cpp
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_dlwarning.cpp: In function 'void add_dlwarning(const char*, const char*, const char*)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_dlwarning.cpp:42:31: error: 'basename' was not declared in this scope; did you mean 'rename'?
+   42 |   current_msg = current_msg + basename(sopath) + ": " + message;
+      |                               ^~~~~~~~
+      |                               rename
+[6/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_globals.h:39,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker.cpp:75:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_fdsan.h:38:10: fatal error: sys/resource.h: No such file or directory
+   38 | #include <sys/resource.h>
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+[7/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_phdr.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_phdr.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_phdr.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_phdr.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_phdr.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.h:38,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker.h:43,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.h:38,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp:29:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:37:40: error: expected initializer before '__libc_tls_generation_copy'
+   37 | __LIBC_HIDDEN__ extern _Atomic(size_t) __libc_tls_generation_copy;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:17: error: expected ';' at end of member declaration
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:19: error: 'generation' does not name a type
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                   ^~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:17: error: expected ';' at end of member declaration
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:3: error: 'int TlsModules::_Atomic(size_t)' cannot be overloaded with 'int TlsModules::_Atomic(size_t)'
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:3: note: previous declaration 'int TlsModules::_Atomic(size_t)'
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.h: In member function 'Elf32_Addr ElfReader::load_start() const':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.h:50:42: error: cast from 'void*' to 'Elf32_Addr' {aka 'unsigned int'} loses precision [-fpermissive]
+   50 |   ElfW(Addr) load_start() const { return reinterpret_cast<ElfW(Addr)>(load_start_); }
+      |                                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/include/compat.h:2,
+                 from <command-line>:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp: In member function 'bool ElfReader::ReadElfHeader()':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp:195:35: error: 'pread64' was not declared in this scope; did you mean 'pread'?
+  195 |   ssize_t rc = TEMP_FAILURE_RETRY(pread64(fd_, &header_, sizeof(header_), file_offset_));
+      |                                   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/win_mman.h:91:34: note: in definition of macro 'TEMP_FAILURE_RETRY'
+   91 | #define TEMP_FAILURE_RETRY(exp) (exp)
+      |                                  ^~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp: In function 'size_t phdr_table_get_load_size(const Elf32_Phdr*, size_t, Elf32_Addr*, Elf32_Addr*, void**)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp:495:26: warning: conversion from 'long long unsigned int' to 'Elf32_Addr' {aka 'unsigned int'} changes value from '18446744073709551615' to '4294967295' [-Woverflow]
+  495 |   ElfW(Addr) min_vaddr = UINTPTR_MAX;
+      |                          ^~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp:510:31: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 |         *writeableAfterExec = (void*) phdr->p_vaddr;
+      |                               ^~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp: In member function 'bool ElfReader::LoadSegments()':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp:814:24: error: 'mmap64' was not declared in this scope; did you mean 'mmap'?
+  814 |       void* seg_addr = mmap64(reinterpret_cast<void*>(seg_page_start),
+      |                        ^~~~~~
+      |                        mmap
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp: In member function 'bool ElfReader::FindPhdr()':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_phdr.cpp:1261:26: error: cast from 'const Elf32_Ehdr*' {aka 'const elf32_hdr*'} to 'Elf32_Addr' {aka 'unsigned int'} loses precision [-fpermissive]
+ 1261 |         return CheckPhdr(reinterpret_cast<ElfW(Addr)>(ehdr) + offset);
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[8/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_utils.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_utils.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_utils.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_utils.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_utils.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_utils.cpp
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_utils.cpp: In function 'std::string resolve_path(const std::string&)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_utils.cpp:218:7: error: 'realpath' was not declared in this scope
+  218 |   if (realpath(original_path, resolved_path) != nullptr) {
+      |       ^~~~~~~~
+[9/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_debug.cpp.obj
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_debug.cpp: In function 'void linker_log_va_list(int, const char*, va_list)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_debug.cpp:40:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+   40 | }
+      | ^
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_debug.cpp: In function 'void linker_log(int, const char*, ...)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_debug.cpp:47:1: warning: visibility attribute not supported in this configuration; ignored [-Wattributes]
+   47 | }
+      | ^
+[10/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_soinfo.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_soinfo.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_soinfo.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_soinfo.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_soinfo.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.h:38,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.cpp:29:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:37:40: error: expected initializer before '__libc_tls_generation_copy'
+   37 | __LIBC_HIDDEN__ extern _Atomic(size_t) __libc_tls_generation_copy;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:17: error: expected ';' at end of member declaration
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:19: error: 'generation' does not name a type
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                   ^~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:17: error: expected ';' at end of member declaration
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:3: error: 'int TlsModules::_Atomic(size_t)' cannot be overloaded with 'int TlsModules::_Atomic(size_t)'
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:3: note: previous declaration 'int TlsModules::_Atomic(size_t)'
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.cpp: In member function 'const Elf32_Sym* soinfo::find_symbol_by_name(SymbolName&, const version_info*) const':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.cpp:349:24: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  349 |         *orig = ret2 ? (void*)(ret2->st_value + load_bias) : nullptr;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.cpp: In member function 'Elf32_Sym* soinfo::gnu_addr_lookup(const void*)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.cpp:455:23: error: cast from 'const void*' to 'Elf32_Addr' {aka 'unsigned int'} loses precision [-fpermissive]
+  455 |   ElfW(Addr) soaddr = reinterpret_cast<ElfW(Addr)>(addr) - load_bias;
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.cpp: In member function 'Elf32_Sym* soinfo::elf_addr_lookup(const void*)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.cpp:476:23: error: cast from 'const void*' to 'Elf32_Addr' {aka 'unsigned int'} loses precision [-fpermissive]
+  476 |   ElfW(Addr) soaddr = reinterpret_cast<ElfW(Addr)>(addr) - load_bias;
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[11/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_config.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_config.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_config.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_config.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_config.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_config.cpp
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_config.cpp: In function 'bool parse_config_file(const char*, const char*, std::unordered_map<std::__cxx11::basic_string<char>, PropertyValue>*, std::string*)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_config.cpp:255:18: error: 'realpath' was not declared in this scope
+  255 |       } else if (realpath(value.c_str(), buf)) {
+      |                  ^~~~~~~~
+[12/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_block_allocator.cpp.obj
+[13/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_relocate.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_relocate.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_relocate.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_relocate.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_relocate.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_relocate.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_globals.h:39,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_relocate.cpp:45:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_fdsan.h:38:10: fatal error: sys/resource.h: No such file or directory
+   38 | #include <sys/resource.h>
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+[14/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_mapped_file_fragment.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_mapped_file_fragment.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_mapped_file_fragment.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_mapped_file_fragment.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_mapped_file_fragment.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_mapped_file_fragment.cpp
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_mapped_file_fragment.cpp: In member function 'bool MappedFileFragment::Map(int, off64_t, size_t, size_t)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_mapped_file_fragment.cpp:87:27: error: 'mmap64' was not declared in this scope; did you mean 'mmap'?
+   87 |                           mmap64(nullptr, map_size, PROT_READ | PROT_WRITE, MAP_PRIVATE, fd, page_min));
+      |                           ^~~~~~
+      |                           mmap
+[15/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_main.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_main.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_main.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_main.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_main.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_main.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_globals.h:39,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_main.cpp:46:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_fdsan.h:38:10: fatal error: sys/resource.h: No such file or directory
+   38 | #include <sys/resource.h>
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+[16/39] Building CXX object CMakeFiles/linker.dir/core/base/mapped_file.cpp.obj
+[17/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_namespaces.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_namespaces.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_namespaces.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_namespaces.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_namespaces.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_namespaces.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.h:38,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_namespaces.cpp:31:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:37:40: error: expected initializer before '__libc_tls_generation_copy'
+   37 | __LIBC_HIDDEN__ extern _Atomic(size_t) __libc_tls_generation_copy;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:17: error: expected ';' at end of member declaration
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:19: error: 'generation' does not name a type
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                   ^~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:17: error: expected ';' at end of member declaration
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:3: error: 'int TlsModules::_Atomic(size_t)' cannot be overloaded with 'int TlsModules::_Atomic(size_t)'
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:3: note: previous declaration 'int TlsModules::_Atomic(size_t)'
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_namespaces.cpp: In member function 'bool android_namespace_t::is_accessible(const std::string&)':
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_namespaces.cpp:45:28: error: 'basename' was not declared in this scope; did you mean 'rename'?
+   45 |     const char *lib_name = basename(file.c_str());
+      |                            ^~~~~~~~
+      |                            rename
+[18/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_globals.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_globals.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_globals.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_globals.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_globals.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_globals.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.h:38,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker.h:43,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_globals.cpp:29:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:37:40: error: expected initializer before '__libc_tls_generation_copy'
+   37 | __LIBC_HIDDEN__ extern _Atomic(size_t) __libc_tls_generation_copy;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:17: error: expected ';' at end of member declaration
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:19: error: 'generation' does not name a type
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                   ^~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:17: error: expected ';' at end of member declaration
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:3: error: 'int TlsModules::_Atomic(size_t)' cannot be overloaded with 'int TlsModules::_Atomic(size_t)'
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:3: note: previous declaration 'int TlsModules::_Atomic(size_t)'
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |   ^~~~~~~
+[19/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_cfi.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_cfi.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_cfi.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_cfi.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_cfi.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_cfi.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.h:38,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker.h:43,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_cfi.h:31,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_cfi.cpp:29:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:37:40: error: expected initializer before '__libc_tls_generation_copy'
+   37 | __LIBC_HIDDEN__ extern _Atomic(size_t) __libc_tls_generation_copy;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:17: error: expected ';' at end of member declaration
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:19: error: 'generation' does not name a type
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                   ^~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:17: error: expected ';' at end of member declaration
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:3: error: 'int TlsModules::_Atomic(size_t)' cannot be overloaded with 'int TlsModules::_Atomic(size_t)'
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:3: note: previous declaration 'int TlsModules::_Atomic(size_t)'
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |   ^~~~~~~
+[20/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_sdk_versions.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/linker/linker_sdk_versions.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/linker/linker_sdk_versions.cpp.obj -MF CMakeFiles\linker.dir\bionic\linker\linker_sdk_versions.cpp.obj.d -o CMakeFiles/linker.dir/bionic/linker/linker_sdk_versions.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_sdk_versions.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.h:38,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker.h:43,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_sdk_versions.cpp:34:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:37:40: error: expected initializer before '__libc_tls_generation_copy'
+   37 | __LIBC_HIDDEN__ extern _Atomic(size_t) __libc_tls_generation_copy;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:17: error: expected ';' at end of member declaration
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:19: error: 'generation' does not name a type
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                   ^~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:17: error: expected ';' at end of member declaration
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:3: error: 'int TlsModules::_Atomic(size_t)' cannot be overloaded with 'int TlsModules::_Atomic(size_t)'
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:3: note: previous declaration 'int TlsModules::_Atomic(size_t)'
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |   ^~~~~~~
+[21/39] Building CXX object CMakeFiles/linker.dir/bionic/linker/linker_logger.cpp.obj
+[22/39] Building CXX object CMakeFiles/linker.dir/bionic/libc/async_safe/async_safe_log.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/bionic/libc/async_safe/async_safe_log.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/bionic/libc/async_safe/async_safe_log.cpp.obj -MF CMakeFiles\linker.dir\bionic\libc\async_safe\async_safe_log.cpp.obj.d -o CMakeFiles/linker.dir/bionic/libc/async_safe/async_safe_log.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/libc/async_safe/async_safe_log.cpp
+D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/libc/async_safe/async_safe_log.cpp:39:10: fatal error: sys/socket.h: No such file or directory
+   39 | #include <sys/socket.h>
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+[23/39] Building CXX object CMakeFiles/linker.dir/core/base/liblog_symbols.cpp.obj
+[24/39] Building CXX object CMakeFiles/linker.dir/core/base/file.cpp.obj
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/file.cpp:50:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include/android-base/logging.h:459:81: warning: 'diagnose_if' attribute directive ignored [-Wattributes]
+  459 | std::ostream& operator<<(std::ostream& stream, const std::string* string_pointer) {
+      |                                                                                 ^
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include/android-base/file.h:24,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/file.cpp:17:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/file.cpp: In lambda function:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include/android-base/macros.h:134:30: warning: attributes at the beginning of statement are ignored [-Wattributes]
+  134 | #define FALLTHROUGH_INTENDED [[clang::fallthrough]]  // NOLINT
+      |                              ^~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/file.cpp:190:9: note: in expansion of macro 'FALLTHROUGH_INTENDED'
+  190 |         FALLTHROUGH_INTENDED;
+      |         ^~~~~~~~~~~~~~~~~~~~
+[25/39] Building CXX object CMakeFiles/linker.dir/core/base/logging.cpp.obj
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/logging.cpp:21:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include/android-base/logging.h:459:81: warning: 'diagnose_if' attribute directive ignored [-Wattributes]
+  459 | std::ostream& operator<<(std::ostream& stream, const std::string* string_pointer) {
+      |                                                                                 ^
+[26/39] Building CXX object CMakeFiles/linker.dir/core/base/stringprintf.cpp.obj
+[27/39] Building CXX object CMakeFiles/linker.dir/core/liblog/logger_write.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/core/liblog/logger_write.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/core/liblog/logger_write.cpp.obj -MF CMakeFiles\linker.dir\core\liblog\logger_write.cpp.obj.d -o CMakeFiles/linker.dir/core/liblog/logger_write.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/logger_write.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/logger_write.cpp:39:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/logger.h:29:3: error: 'atomic_int' does not name a type
+   29 |   atomic_int fd;
+      |   ^~~~~~~~~~
+[28/39] Building CXX object CMakeFiles/linker.dir/core/base/strings.cpp.obj
+[29/39] Building CXX object CMakeFiles/linker.dir/core/base/threads.cpp.obj
+[30/39] Building CXX object CMakeFiles/linker.dir/core/liblog/properties.cpp.obj
+[31/39] Building CXX object CMakeFiles/linker.dir/core/base/parsebool.cpp.obj
+[32/39] Building CXX object CMakeFiles/linker.dir/core/base/properties.cpp.obj
+[33/39] Building CXX object CMakeFiles/linker.dir/src/zip_archive_stream_entry.cc.obj
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/core/libziparchive/zip_archive_stream_entry.cc:30,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/src/zip_archive_stream_entry.cc:3:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include/android-base/logging.h:459:81: warning: 'diagnose_if' attribute directive ignored [-Wattributes]
+  459 | std::ostream& operator<<(std::ostream& stream, const std::string* string_pointer) {
+      |                                                                                 ^
+[34/39] Building C object CMakeFiles/linker.dir/bionic/libc/upstream-openbsd/lib/libc/string/strlcpy.c.obj
+[35/39] Building CXX object CMakeFiles/linker.dir/bionic/libdl/libdl.cpp.obj
+[36/39] Building CXX object CMakeFiles/linker.dir/src/linker.cpp.obj
+FAILED: [code=1] CMakeFiles/linker.dir/src/linker.cpp.obj 
+D:\a\_temp\msys64\mingw64\bin\c++.exe -DPATH_MAX=256 -D_GNU_SOURCE -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include/win32 -ID:/a/mcpelauncher-linker/mcpelauncher-linker/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/liblog/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/core/libcutils/include -ID:/a/mcpelauncher-linker/mcpelauncher-linker/public_include -std=gnu++17 -include compat.h -MD -MT CMakeFiles/linker.dir/src/linker.cpp.obj -MF CMakeFiles\linker.dir\src\linker.cpp.obj.d -o CMakeFiles/linker.dir/src/linker.cpp.obj -c D:/a/mcpelauncher-linker/mcpelauncher-linker/src/linker.cpp
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/bionic/linker/linker_soinfo.h:38,
+                 from D:/a/mcpelauncher-linker/mcpelauncher-linker/src/linker.cpp:3:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:37:40: error: expected initializer before '__libc_tls_generation_copy'
+   37 | __LIBC_HIDDEN__ extern _Atomic(size_t) __libc_tls_generation_copy;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:17: error: expected ';' at end of member declaration
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:19: error: 'generation' does not name a type
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |                   ^~~~~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:17: error: expected ';' at end of member declaration
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |                 ^
+      |                  ;
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:123:3: error: 'int TlsModules::_Atomic(size_t)' cannot be overloaded with 'int TlsModules::_Atomic(size_t)'
+  123 |   _Atomic(size_t) *generation_libc_so = nullptr;
+      |   ^~~~~~~
+D:/a/mcpelauncher-linker/mcpelauncher-linker/include/private/bionic_elf_tls.h:122:3: note: previous declaration 'int TlsModules::_Atomic(size_t)'
+  122 |   _Atomic(size_t) generation = kTlsGenerationFirst;
+      |   ^~~~~~~
+[37/39] Building CXX object CMakeFiles/linker.dir/core/libziparchive/zip_archive.cc.obj
+In file included from D:/a/mcpelauncher-linker/mcpelauncher-linker/core/libziparchive/zip_archive.cc:46:
+D:/a/mcpelauncher-linker/mcpelauncher-linker/core/base/include/android-base/logging.h:459:81: warning: 'diagnose_if' attribute directive ignored [-Wattributes]
+  459 | std::ostream& operator<<(std::ostream& stream, const std::string* string_pointer) {
+      |                                                                                 ^
+[38/39] Building C object CMakeFiles/linker.dir/bionic/libc/upstream-openbsd/lib/libc/string/strlcat.c.obj
+ninja: build stopped: cannot make progress due to previous errors.
