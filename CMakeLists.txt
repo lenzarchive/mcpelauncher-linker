@@ -5,6 +5,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED 17)
 enable_language(CXX)
 
 project(mcpelauncher-linker)
+if(MSVC)
+    message(FATAL_ERROR "Use MinGW or clang, MSVC is not supported")
+endif()
 
 # Not working hiding it to impl
 # add_library(linker_private INTERFACE)
