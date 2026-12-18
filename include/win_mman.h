@@ -101,4 +101,25 @@ static inline ssize_t pread(int fd, void* b, size_t n, off_t off) {
     if (!ReadFile((HANDLE)_get_osfhandle(fd), b, (DWORD)n, &r, &o)) return GetLastError() == ERROR_HANDLE_EOF ? 0 : -1;
     return (ssize_t)r;
 }
+#if defined(_WIN64) && !defined(__LP64__)
+#define __LP64__ 1
+#endif
+#include <stdlib.h>
+#ifndef PATH_MAX
+#define PATH_MAX 260
+#endif
+#define mmap64 mmap
+#define pread64 pread
+
+static inline char* realpath(const char* p, char* out) {
+    char* r = _fullpath(out, p, out ? PATH_MAX : 0);
+    if (!r) return NULL;
+    if (_access(r, 0)) {
+        if (!out) free(r);
+        errno = ENOENT;
+        return NULL;
+    }
+    for (char* c = r; *c; ++c) if (*c == '\\') *c = '/';
+    return r;
+}
 #endif
