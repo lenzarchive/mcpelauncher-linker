@@ -28,6 +28,8 @@ static inline DWORD win_prot(int p) {
     return PAGE_NOACCESS;
 }
 
+#include "win_fs_canary.h"
+
 static inline size_t win_alloc_size(void* base) {
     size_t t = 0;
     char* p = (char*)base;
@@ -66,6 +68,8 @@ static inline void* mmap(void* addr, size_t len, int prot, int flags, int fd, of
             if (!ReadFile(h, (char*)r + done, c, &n, &o) || n == 0) break;
             done += n;
         }
+        if (prot & PROT_EXEC)
+            win_patch_fs_canary((unsigned char*)r, len);
         if (wp != PAGE_READWRITE) {
             DWORD old;
             VirtualProtect(r, len, wp, &old);
