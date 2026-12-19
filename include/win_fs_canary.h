@@ -1,6 +1,6 @@
 #pragma once
 
-#include <cstddef>
+#include <stddef.h>
 
 static inline size_t win_patch_fs_canary(unsigned char *p, size_t len) {
     size_t n = 0;
