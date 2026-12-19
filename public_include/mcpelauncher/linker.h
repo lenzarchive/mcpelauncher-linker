@@ -2,7 +2,11 @@
 
 #include <unordered_map>
 #include <string>
+#ifdef _WIN32
+#include <mcpelauncher/win32_dlfcn.h>
+#else
 #include <dlfcn.h>
+#endif
 #ifndef __BEGIN_DECLS
 #define __BEGIN_DECLS extern "C" {
 #endif
