@@ -11,6 +11,10 @@ namespace linker::libdl {
     std::unordered_map<std::string, void *> get_dl_symbols();
 }
 
+void linker::init() {
+    linker::init(nullptr);
+}
+
 void linker::init(void (*patch_libdl)(std::unordered_map<std::string, void *> &)) {
     const char * verbosity = getenv("MCPELAUNCHER_LINKER_VERBOSITY");
     if(verbosity) {
