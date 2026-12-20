@@ -11,13 +11,17 @@ namespace linker::libdl {
     std::unordered_map<std::string, void *> get_dl_symbols();
 }
 
-void linker::init() {
+void linker::init(void (*patch_libdl)(std::unordered_map<std::string, void *> &)) {
     const char * verbosity = getenv("MCPELAUNCHER_LINKER_VERBOSITY");
     if(verbosity) {
         g_ld_debug_verbosity = std::stoi(std::string(verbosity));
     }
     solist_init();
-    linker::load_library("libdl.so", linker::libdl::get_dl_symbols());
+    auto libdl_symbols = linker::libdl::get_dl_symbols();
+    if(patch_libdl) {
+        patch_libdl(libdl_symbols);
+    }
+    linker::load_library("libdl.so", libdl_symbols);
 }
 
 void *linker::load_library(const char *name, const std::unordered_map<std::string, void *> &symbols) {

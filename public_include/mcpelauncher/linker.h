@@ -71,7 +71,7 @@ namespace linker {
         __loader_android_update_LD_LIBRARY_PATH(ld_library_path);
     }
 
-    void init();
+    void init(void (*patch_libdl)(std::unordered_map<std::string, void*> &) = nullptr);
 
     void *load_library(const char *name, const std::unordered_map<std::string, void*> &symbols);
     int unload_library(void *);
