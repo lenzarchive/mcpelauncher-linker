@@ -63,6 +63,9 @@ void linker::relocate(void *handle, const std::unordered_map<std::string, void *
 }
 
 #if defined(_WIN32)
+void set_library_relocated_callback(void (*cb)(const char* soname, const char* realpath,
+                                               uintptr_t base, uintptr_t load_bias, size_t size));
+
 void linker::set_library_relocated_callback(void (*cb)(const char* soname, const char* realpath,
                                                        uintptr_t base, uintptr_t load_bias, size_t size)) {
     ::set_library_relocated_callback(cb);
