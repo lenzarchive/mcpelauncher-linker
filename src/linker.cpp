@@ -62,6 +62,13 @@ void linker::relocate(void *handle, const std::unordered_map<std::string, void *
     soinfo->add_symbols(symbols);
 }
 
+#if defined(_WIN32)
+void linker::set_library_relocated_callback(void (*cb)(const char* soname, const char* realpath,
+                                                       uintptr_t base, uintptr_t load_bias, size_t size)) {
+    ::set_library_relocated_callback(cb);
+}
+#endif
+
 extern "C" void __loader_assert(const char* file, int line, const char* msg) {
     fprintf(stderr, "linker assert failed at %s:%i: %s\n", file, line, msg);
     abort();

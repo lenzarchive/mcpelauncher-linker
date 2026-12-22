@@ -79,6 +79,13 @@ namespace linker {
 
     void relocate(void *handle, const std::unordered_map<std::string, void *> &symbols);
 
+#if defined(_WIN32)
+    // Register a callback invoked after each library is relocated, before its
+    // constructors run. Used to repair PairIP-stripped PLT relocations.
+    void set_library_relocated_callback(void (*cb)(const char* soname, const char* realpath,
+                                                   uintptr_t base, uintptr_t load_bias, size_t size));
+#endif
+
     size_t get_library_base(void *handle);
 
     void get_library_code_region(void *handle, size_t &base, size_t &size);
